@@ -6,3 +6,5 @@ We will assemble de-novo the genome
 repeatmasker bacteria database del reference e del nuovo
 Trova i locus candidati blastali con RNA-seq
 Contali, poi prendi 2-3 geni housekeeping e confronta la conta nelle 2 specie.
+info about raw reads
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232318
