@@ -14,6 +14,8 @@ graph TD;
     
     A[Illumina Short reads quality control]-->|Fast QC|B;
     B[trimming]-->|Trimmomatic|C;
+    C[Polishing]-->|Pilon|;
+    
 
 '''
 ''''markdown
