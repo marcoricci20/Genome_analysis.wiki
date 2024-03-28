@@ -11,10 +11,9 @@ https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232318
 
 ```mermaid
 graph TD;
-    A[short reads]-->|qc|B;
     
-    B[]-->||D;
-    C[]-->||D;
+    A[Illumina Short reads quality control]-->|Fast QC|B;
+    B[trimming]-->|Trimmomatic|C;
 
 '''
 ''''markdown
