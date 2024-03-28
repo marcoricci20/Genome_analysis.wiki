@@ -12,7 +12,7 @@ https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232318
 ```mermaid
 graph TD;
     A[short reads]-->|qc|B;
-    A[]-->||C;
+    
     B[]-->||D;
     C[]-->||D;
 
