@@ -11,12 +11,16 @@ https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232318
 
 ```mermaid
 graph TD;
-    
+    B-Cut_adapt, samtools
     A[Illumina Short reads quality control]-->|Fast QC|B;
     B[trimming]-->|Trimmomatic|C;
-    C[Polishing]-->|Pilon|;
-    
-
+    C[Illumina Short reads]-->|Pilon|G;
+    G[Polished assebly];
+    E[Nanopore long reads]-->|Flye|F;
+    F[Long reads assembly]--->|Pilon|G;
+    H[RNA-reads]-->|feature count|
+       
+    Annotation  Prokka gene annotation fa tutto lui
 '''
 ''''markdown
 text
