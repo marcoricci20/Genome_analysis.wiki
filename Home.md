@@ -3,8 +3,6 @@ Streptomyces rimosus is a bacterium of phylum actinomycetota that is used for th
  An alternative strain of Streptomyces rimosus was created after a process of mutagenesis. The notable characteristics of the mutant strain Streptomyces rimosus HP126 is the higher production of Oxytetracycline in comparison to the wild type.
 The goal of this project is to create a de-novo assembly of the mutant bacterium to analyze the genomic mutation and to study the differential expression.
 
-info about raw reads
-https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232318
 
 ```mermaid
 graph TD;
