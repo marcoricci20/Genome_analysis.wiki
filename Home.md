@@ -1,12 +1,15 @@
-PROJECT PLAN 
-Streptomyces rimosus is a bacterium of phylum actinomycetota that is used for the industrial production of the antibiotic Oxytetracycline.
- An alternative strain of Streptomyces rimosus was created after a process of mutagenesis. The notable characteristics of the mutant strain Streptomyces rimosus HP126 is the higher production of Oxytetracycline in comparison to the wild type.
-The goal of this project is to create a de-novo assembly of the mutant bacterium to analyze the genomic mutation and to study the differential expression.
+
+PROJECT PLAN
+
+Streptomyces rimosus is a bacterium belonging to the phylum Actinomycetota, utilized in the industrial production of the antibiotic Oxytetracycline.
+
+An alternative strain of Streptomyces rimosus was developed through a mutagenesis process. The notable characteristic of the mutant strain Streptomyces rimosus HP126 is its enhanced production of Oxytetracycline compared to the wild type.
+
+The objective of this project is to perform a de novo assembly of the mutant bacterium's genome to analyze genomic mutations and study differential expression.
 
 DATASET
-The genome of Streptomyces rimosus HP126 will be assembled from Nanopore long reads polished with Illumina short reads. The differential expression will be evaluated mapping on the respective genomes the Illumina derived RNA reads from both mutant and wild type strains.
 
-
+The genome of Streptomyces rimosus HP126 will be assembled using Nanopore long reads, which will be refined with Illumina short reads. Differential expression analysis will involve mapping Illumina-derived RNA reads from both mutant and wild-type strains to their respective genomes.
 ```mermaid
 graph TD;
     
