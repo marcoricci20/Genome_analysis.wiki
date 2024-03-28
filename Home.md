@@ -17,7 +17,7 @@ graph TD;
     C[trimming]-->|Trimmomatic|D;
     D[Assembly polishing]-->|Pilon|G;
     E[Nanopore long reads assembly]---->|Flye|D;
-    H[RNA reads quality control]---->|Fast QC|F;
+    H[RNA reads quality control]------>|Fast QC|F;
     F[RNA mapping]-->|BWA|I;
     G[Gene annotation]-->|Prokka|F;      
     I[Differential expression analysis]-->|Feature count|L;
