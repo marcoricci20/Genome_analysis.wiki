@@ -1,11 +1,8 @@
-Welcome to the Genome_analysis wiki!
-PROJECT 
-denovo pacbio
-illumina correction
-We will assemble de-novo the genome
-repeatmasker bacteria database del reference e del nuovo
-Trova i locus candidati blastali con RNA-seq
-Contali, poi prendi 2-3 geni housekeeping e confronta la conta nelle 2 specie.
+PROJECT PLAN 
+Streptomyces rimosus is a bacterium of phylum actinomycetota that is used for the industrial production of the antibiotic Oxytetracycline.
+ An alternative strain of Streptomyces rimosus was created after a process of mutagenesis. The notable characteristics of the mutant strain Streptomyces rimosus HP126 is the higher production of Oxytetracycline in comparison to the wild type.
+The goal of this project is to create a de-novo assembly of the mutant bacterium to analyze the genomic mutation and to study the differential expression.
+
 info about raw reads
 https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232318
 
