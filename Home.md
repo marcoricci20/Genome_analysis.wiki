@@ -24,4 +24,6 @@ graph TD;
     L[Genome comparison]-->|BLAST|M;
     M[Analysis of Transposable elements]-->|repeat masker|DISCUSSION;
   
+Z[saturday_13]-->|quality control|W;
+W[sunday_14]-->||Y
 '''
