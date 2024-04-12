@@ -19,11 +19,14 @@ graph TD;
     E[Nanopore long reads assembly]---->|Flye|D;
     H[RNA reads quality control]------>|Fast QC|F;
     F[RNA mapping]-->|BWA|I;
-    G[Gene annotation]-->|Prokka|F;      
-    I[Differential expression analysis]-->|Feature count|L;
-    L[Genome comparison]-->|BLAST|M;
-    M[Analysis of Transposable elements]-->|repeat masker|DISCUSSION;
+    G[Gene annotation]-->|Prokka|F; 
+    G[Gene annotation]-->|Prokka|M;
+ 
+    I[Read Count]-->|Feature Count|L;
+    L[Differential expression analysis]-->|DESeq2|DISCUSSION;
+    M[Genome comparison]-->|BLAST|N;
+    N[Analysis of Transposable elements]-->|repeat masker|DISCUSSION;
   
 Z[saturday_13]-->|quality control|W;
-W[sunday_14]-->||Y
+W[sunday_14]-->|assembly|Y;
 '''
