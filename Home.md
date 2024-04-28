@@ -16,7 +16,7 @@ graph TD;
     A[Illumina Short reads quality control]-->|Fast QC|B;
    B[trimming]--->|Trimmomatic|O;
    O[DNA mapping]-->|BWA|D;
-   D[Assembly polishing]->|Pilon|G;
+   D[Assembly polishing]-->|Pilon|G;
    E[Nanopore long reads assembly]---->|Flye|D;
    H[RNA reads quality control]------>|Fast QC|F;
    F[RNA mapping]-->|BWA|I;
