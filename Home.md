@@ -14,13 +14,14 @@ The genome of Streptomyces rimosus HP126 will be assembled using Nanopore long r
 graph TD;
     
     A[Illumina Short reads quality control]-->|Fast QC|B;
-   B[trimming]--->|Trimmomatic|D;
-    D[Assembly polishing]-->|Pilon|G;
-    E[Nanopore long reads assembly]---->|Flye|D;
-    H[RNA reads quality control]------>|Fast QC|F;
-    F[RNA mapping]-->|BWA|I;
-    G[Gene annotation]-->|Prokka|F; 
-    G[Gene annotation]-->|Prokka|M;
+   B[trimming]--->|Trimmomatic|O;
+   O[DNA mapping]->|BWA|D;
+   D[Assembly polishing]->|Pilon|G;
+   E[Nanopore long reads assembly]---->|Flye|D;
+   H[RNA reads quality control]------>|Fast QC|F;
+   F[RNA mapping]-->|BWA|I;
+   G[Gene annotation]-->|Prokka|F; 
+   G[Gene annotation]-->|Prokka|M;
  
     I[Read Count]-->|Feature Count|L;
     L[Differential expression analysis]-->|DESeq2|DISCUSSION;
