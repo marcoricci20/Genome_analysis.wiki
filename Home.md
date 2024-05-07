@@ -20,7 +20,8 @@ graph TD;
    E[Nanopore long reads assembly]------>|Flye|D;
    H[RNA reads quality control]------->|Fast QC|F;
    F[RNA mapping]-->|BWA|I; 
-   G[Gene annotation]-->|Prokka|M;
+   G[Gene annotation]-->|Prokka|P;
+   P[assembly quality evaluation]-->|Quast|M
  
     I[Read Count]-->|Feature Count|L;
     L[Differential expression analysis]-->|DESeq2|DISCUSSION;
