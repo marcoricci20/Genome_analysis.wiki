@@ -23,7 +23,7 @@ graph TD;
    G[Gene annotation]-->|Prokka|P;
    P[assembly quality evaluation]-->|Quast|M;
    P[assembly quality evaluation]-->I;
-    I[Read Count]-->|Feature Count|L;
+    I[Read Count]-->|HTseq|L;
     L[Differential expression analysis]-->|DESeq2|DISCUSSION;
     M[Genome comparison]-->|BLAST|N;
     N[Analysis of Transposable elements]-->|repeat masker|DISCUSSION;
