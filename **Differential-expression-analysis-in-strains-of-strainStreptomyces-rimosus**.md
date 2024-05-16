@@ -10,4 +10,6 @@ BWA DNA
 BWA RNA
 Pilon polished 
 Prokka
+Blast
+DESeq2...
 
