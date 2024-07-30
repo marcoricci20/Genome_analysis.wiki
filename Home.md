@@ -9,9 +9,9 @@ The objective of this project is to perform a de novo assembly of the mutant bac
 
 DATASET
 
-The genome of Streptomyces rimosus HP126 will be assembled using Nanopore long reads, which will be refined with Illumina short reads. Differential expression analysis will involve mapping Illumina-derived RNA reads from both mutant and wild-type strains to their respective genomes.
+The genome of Streptomyces rimosus HP126 will be assembled using Nanopore long reads, which will be refined with Illumina short reads. Differential expression analysis will involve mapping Illumina-derived RNA reads from both mutant and wild-type strains to their respective genomes. Riparto da qui
 ```mermaid
-graph TD;
+graph TD; 
     
    A[Illumina Short reads quality control]--->|Fast QC|B;
    B[trimming]--->|Trimmomatic|O;
