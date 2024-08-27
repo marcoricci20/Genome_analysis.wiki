@@ -28,6 +28,4 @@ graph TD;
     M[Genome comparison]-->|BLAST|N;
     N[Analysis of Transposable elements]-->|repeat masker|DISCUSSION;
   
-Z[saturday_13]-->|quality control|W;
-W[sunday_14]-->|assembly|Y;
 '''
